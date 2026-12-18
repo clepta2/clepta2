@@ -1,38 +1,83 @@
-# Jeferson Henrique dos Santos Novais
+![Jeferson · @clepta2 · Desenvolvedor full stack. Pôr do sol no litoral do Guarujá, com farol e veleiro.](./assets/guaruja.svg)
 
-Desenvolvedor e dono da Diff Store. Construo o OZPro, sistema para assistências técnicas, e a Ponte API, catálogo das minhas APIs públicas.
+<p align="center">
+  <a href="mailto:clepta2@gmail.com"><strong>E-mail</strong></a> &nbsp; · &nbsp;
+  <a href="https://wa.me/5513996826349"><strong>WhatsApp</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.instagram.com/diffstoregja/"><strong>Instagram</strong></a>
+</p>
 
-Trabalho com **Rust**, **TypeScript** e JavaScript.
+Olá! Sou **Jeferson Henrique dos Santos Novais**, desenvolvedor e proprietário da **Diff Store**. Trabalho com **JavaScript**, **TypeScript** e **Rust**. Crio sistemas para assistências técnicas, aplicativos e APIs que outros desenvolvedores podem integrar aos seus projetos.
 
-Estudo Gestão da Tecnologia da Informação na UNICESP/FASUL.
+## Experiência e produtos
 
-## Contato
+<p align="center">
+  <a href="https://ozpro.com.br/"><img src="./assets/ozpro.svg" width="49%" alt="OZPro — gestão de assistências técnicas"></a>
+  <a href="https://ponte.ozpro.com.br/"><img src="./assets/ponte.svg" width="49%" alt="Ponte API — catálogo de APIs"></a>
+</p>
 
-- E-mail: [clepta2@gmail.com](mailto:clepta2@gmail.com)
-- WhatsApp: [(13) 99682-6349](https://wa.me/5513996826349)
-- Site: [ozpro.com.br](https://ozpro.com.br/)
-- APIs: [ponte.ozpro.com.br](https://ponte.ozpro.com.br/)
-- Instagram: [@diffstoregja](https://www.instagram.com/diffstoregja/)
+**[OZPro](https://ozpro.com.br/) · Gestão de assistências técnicas**<br>
+Desenvolvo o sistema que acompanha o reparo desde a abertura da ordem de serviço até a venda no balcão. O sistema reúne estoque de peças, ponto de venda, financeiro, emissão fiscal e atendimento por WhatsApp.
 
-## Projetos
+**[Ponte API](https://ponte.ozpro.com.br/) · Ferramentas para desenvolvedores**<br>
+Reuni as APIs que uso nos meus produtos em um catálogo público. Mantenho os serviços em Cloudflare Workers, os SDKs em JavaScript e as definições de tipos para TypeScript. Também desenvolvo a [Ponte CLI](https://github.com/clepta2/ponte-cli) para testar consultas pelo terminal.
 
-| Projeto | O que faz |
+**Sistemas e pesquisa · Rust**<br>
+Uso Rust em módulos compilados para WebAssembly e em experimentos de computação paralela com Vulkan. Comparo o tempo de execução e o consumo de memória de diferentes implementações.
+
+## Tecnologias
+
+| Área | Ferramentas que uso |
 | --- | --- |
-| [OZPro](https://ozpro.com.br/) | Ordem de serviço, PDV, estoque, financeiro e fiscal para assistência técnica |
-| [Ponte API](https://ponte.ozpro.com.br/) | Catálogo e gateway das APIs que uso nos meus sites |
-| [fichatecnica-pro](https://github.com/clepta2/fichatecnica-pro) | Ficha técnica de mais de 7.700 aparelhos, com comparador |
-| [ceps-pro](https://github.com/clepta2/ceps-pro) | Consulta de CEP do Brasil |
-| [cnpj-pro](https://github.com/clepta2/cnpj-pro) | Consulta de CNPJ e quadro societário |
-| [ncmfiscal-pro](https://github.com/clepta2/ncmfiscal-pro) | Classificação fiscal de 15.042 NCMs |
-| [tradninja-pro](https://github.com/clepta2/tradninja-pro) | Tradução da interface dos meus sites |
-| [icons-pro](https://github.com/clepta2/icons-pro) | Ícones e logos servidos pela minha própria API |
-| [graficos-pro](https://github.com/clepta2/graficos-pro) | Gráficos em SVG gerados na borda |
-| [pdf-pro](https://github.com/clepta2/pdf-pro) | Geração de PDF para recibos e documentos |
+| Linguagens | **JavaScript**, **TypeScript**, **Rust**, Python, SQL |
+| Web | HTML, CSS, React, Vite, Tailwind CSS, Framer Motion |
+| Aplicativos | React Native, Expo, Expo Router |
+| Backend | Node.js, Express, APIs REST, WebSocket, OpenAPI e Swagger |
+| Cloudflare | Workers, Pages, Wrangler, KV, R2, D1, Workers AI |
+| Dados | PostgreSQL, Supabase, Supabase Auth, Realtime |
+| Desempenho | Cargo, WebAssembly, Vulkan, GLSL |
+| Testes e entrega | Git, GitHub Actions, Docker, Jest, Supertest, ESLint, Prettier |
 
-Os outros repositórios públicos são APIs de validação e consulta: CPF, CNPJ, boleto, Pix, telefone, e-mail, placa, FIPE, bancos, cotações, clima, feriados e QR Code.
+## Projetos públicos
 
-## O que uso
+- **[Novaix Fitness](https://github.com/clepta2/novaixfitness)** · Aplicativo de treinos com IA e recursos de comunidade. Uso React Native e Expo no aplicativo, Express na API e Supabase para autenticação e dados.
+- **[DiffAI](https://github.com/clepta2/diffai)** · Orquestração de agentes em Node.js. O projeto reúne gerenciamento de memória, seleção de ferramentas e comunicação por WebSocket.
+- **[Ficha Técnica Pro](https://github.com/clepta2/fichatecnica-pro)** · API para consultar e comparar mais de **7.700 modelos de smartphones** de **119 marcas**, com o catálogo armazenado no Cloudflare KV.
+- **[Gráficos Pro](https://github.com/clepta2/graficos-pro)** · Geração de gráficos em SVG a partir de uma URL ou de dados JSON. O resultado pode ser incorporado como imagem em uma página.
 
-**Rust**, **TypeScript**, JavaScript, HTML e CSS. Cloudflare Workers, D1, KV e R2 na borda, Supabase no banco. As APIs rodam sem chave obrigatória para leitura, com limite contra abuso.
+### APIs por área
 
-No GitHub desde 2021, com 40 repositórios públicos.
+<details>
+<summary><strong>Dados brasileiros, mapas e consultas</strong></summary>
+
+- **Empresas e endereços** · [CNPJ](https://github.com/clepta2/cnpj-pro), [CEP](https://github.com/clepta2/ceps-pro), [municípios](https://github.com/clepta2/municipios-pro) e [feriados](https://github.com/clepta2/feriados-pro).
+- **Mobilidade** · [Rotas](https://github.com/clepta2/rotas-pro), [rastreio](https://github.com/clepta2/rastreio-pro), [placas](https://github.com/clepta2/placas-pro) e [tabela FIPE](https://github.com/clepta2/fipe-pro).
+- **Dados financeiros** · [Bancos](https://github.com/clepta2/bancos-pro), [cotações](https://github.com/clepta2/cotacoes-pro) e [preços de criptoativos](https://github.com/clepta2/cripto-ticker-pro).
+- **Outras consultas** · [Clima](https://github.com/clepta2/clima-pro), [futebol](https://github.com/clepta2/futebol-pro), [fichas técnicas](https://github.com/clepta2/fichatecnica-pro), [geolocalização por IP](https://github.com/clepta2/geoip-pro) e [dados de conexão](https://github.com/clepta2/clientinspector-pro).
+
+</details>
+
+<details>
+<summary><strong>Validação, pagamentos e fiscal</strong></summary>
+
+- **Cadastros** · [CPF](https://github.com/clepta2/cpfvalidator-pro), [inscrição estadual](https://github.com/clepta2/ievalidator-pro), [e-mail](https://github.com/clepta2/validadormail-pro) e [telefone](https://github.com/clepta2/validadortel-pro).
+- **Pagamentos e fiscal** · [Pix](https://github.com/clepta2/pixvalidator-pro), [boletos](https://github.com/clepta2/boletovalidator-pro) e [classificação NCM](https://github.com/clepta2/ncmfiscal-pro).
+- **Segurança** · [Antifraude](https://github.com/clepta2/antifraude-pro), [compliance](https://github.com/clepta2/compliance-pro) e [força de senhas](https://github.com/clepta2/passvalidator-pro).
+
+</details>
+
+<details>
+<summary><strong>Documentos, interfaces e ferramentas de teste</strong></summary>
+
+- **Documentos** · [Geração de PDF](https://github.com/clepta2/pdf-pro), [OCR](https://github.com/clepta2/ocr-pro) e [QR Code](https://github.com/clepta2/qrcode-pro).
+- **Interfaces** · [Tradução com TradNinja](https://github.com/clepta2/tradninja-pro), [ícones](https://github.com/clepta2/icons-pro) e [gráficos SVG](https://github.com/clepta2/graficos-pro).
+- **Testes** · [Dados sintéticos](https://github.com/clepta2/geradorfake-pro) e [perfis fictícios](https://github.com/clepta2/geradordepessoas-pro).
+
+</details>
+
+## Formação
+
+**Gestão da Tecnologia da Informação** · UNICESP/FASUL · Em andamento
+
+---
+
+[clepta2@gmail.com](mailto:clepta2@gmail.com) &nbsp; · &nbsp; [Diff Store](https://www.instagram.com/diffstoregja/) &nbsp; · &nbsp; [Todos os repositórios públicos](https://github.com/clepta2?tab=repositories&type=public)
