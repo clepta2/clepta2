@@ -9,6 +9,14 @@
 
 Olá! Sou **Jeferson Henrique dos Santos Novais**, desenvolvedor e proprietário da **Diff Store**. Trabalho com **JavaScript**, **TypeScript** e **Rust**. Crio sistemas para assistências técnicas, aplicativos e APIs que outros desenvolvedores podem integrar aos seus projetos.
 
+## Contato
+
+- **Dúvidas, contratação e empregos:** [clepta2@gmail.com](mailto:clepta2@gmail.com)
+- **OZPro / Diff Store:** [contato@ozpro.com.br](mailto:contato@ozpro.com.br)
+- **Faculdade:** [jeferson58831@faculdadeunicesp.edu.br](mailto:jeferson58831@faculdadeunicesp.edu.br)
+
+[**Formulário de contato**](https://forms.gle/HZTyx36nD68huuYP9)
+
 ## Experiência e produtos
 
 <p align="center">
