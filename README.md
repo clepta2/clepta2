@@ -3,7 +3,8 @@
 <p align="center">
   <a href="mailto:clepta2@gmail.com"><strong>E-mail</strong></a> &nbsp; · &nbsp;
   <a href="https://wa.me/5513996826349"><strong>WhatsApp</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.instagram.com/diffstoregja/"><strong>Instagram</strong></a>
+  <a href="https://www.instagram.com/diffstoregja/"><strong>Instagram</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.facebook.com/DiffStoreGJA/"><strong>Facebook</strong></a>
 </p>
 
 Olá! Sou **Jeferson Henrique dos Santos Novais**, desenvolvedor e proprietário da **Diff Store**. Trabalho com **JavaScript**, **TypeScript** e **Rust**. Crio sistemas para assistências técnicas, aplicativos e APIs que outros desenvolvedores podem integrar aos seus projetos.
@@ -77,6 +78,10 @@ Uso Rust em módulos compilados para WebAssembly e em experimentos de computaç�
 ## Formação
 
 **Gestão da Tecnologia da Informação** · UNICESP/FASUL · Em andamento
+
+## Diff Store
+
+[Buscar no Google](https://www.google.com/search?q=diff+store) &nbsp; · &nbsp; [Menções no Facebook](https://www.facebook.com/DiffStoreGJA/mentions/) &nbsp; · &nbsp; [Cadastro na Serasa Experian](https://empresas.serasaexperian.com.br/consulta-gratis/48916772-JEFERSON-HENRIQUE-DOS-SANTOS-NOVAIS-ME-48916772000102)
 
 ---
 
