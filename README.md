@@ -2,6 +2,8 @@
 
 Desenvolvedor e dono da Diff Store. Construo o OZPro, sistema para assistências técnicas, e a Ponte API, catálogo das minhas APIs públicas.
 
+Trabalho com **Rust**, **TypeScript** e JavaScript.
+
 Estudo Gestão da Tecnologia da Informação na UNICESP/FASUL.
 
 ## Contato
@@ -31,6 +33,6 @@ Os outros repositórios públicos são APIs de validação e consulta: CPF, CNPJ
 
 ## O que uso
 
-JavaScript, TypeScript, HTML, CSS e Rust. Cloudflare Workers, D1, KV e R2 na borda, Supabase no banco. As APIs rodam sem chave obrigatória para leitura, com limite contra abuso.
+**Rust**, **TypeScript**, JavaScript, HTML e CSS. Cloudflare Workers, D1, KV e R2 na borda, Supabase no banco. As APIs rodam sem chave obrigatória para leitura, com limite contra abuso.
 
-No GitHub desde 2021, com 39 repositórios públicos.
+No GitHub desde 2021, com 40 repositórios públicos.
